@@ -25,3 +25,17 @@ Análisis 5.1 En la versión 3 el orden de los mensajes es secuencial, si por el
 Analisis 5.2 Si quisiera que los tres se consultaran en orden, escribiria el codigo tomando su estructura actual de async/await.
 
 Análisis 5.3 Fue más fácil con async/await.
+
+Pregunta de analisis del ejercicio 3 :
+Rta: Una solución tiene 3  niveles de anidamiento y 3 if (err). 
+
+Pregunta de analisis del ejericio 4 :
+Desaparecieron los 3 if (err) que utilizábamos en el ejercicio 3 con callbacks.
+El manejo de erres se trasladó al .catch(), que permite manejar en un solo lugar los errores que ocurran durante la cadena de promesas.
+.finally sirve para ejecutar una acción al finalizar el proceso, independientemente de si tuvo éxito o presentó un error.
+
+
+Preguntas del ejercicio 5: 
+El tiempo si coincide con lo medido. 
+
+Si un ingrediente se quema (rechazo) y como use Promise.all no entrega el pedido completo porque como se rechazo una promesa Promise.all tambien se rechaza 
